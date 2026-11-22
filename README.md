@@ -121,10 +121,7 @@ Backend and AI engineer with ~5 years of experience delivering backend systems, 
 <!--START_SECTION:waka-->
 
 ```txt
-Other        49 mins               ███████████████████░░░░░░   76.14 %
-TypeScript   8 mins                ███▒░░░░░░░░░░░░░░░░░░░░░   13.71 %
-HTML         6 mins                ██▒░░░░░░░░░░░░░░░░░░░░░░   09.89 %
-Markdown     0 secs                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.25 %
+Other   49 mins               █████████████████████████   100.00 %
 ```
 
 <!--END_SECTION:waka-->
